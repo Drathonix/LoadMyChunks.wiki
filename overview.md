@@ -7,8 +7,12 @@ Load my Chunks provides some integration with Computercraft Including:
 
 Computercraft support is not fully implemented for all versions past 1.16.5.
 ✅= Full Support
-⛔= LMC does not support CC:T or is not released for this version.
+
+⛔= LMC does not support CC:T
+
 ❌= CC:T not available for this version.
+
+NA = Mod loader doesn't exist or LMC just doesn't support this version.
 
 | MC_Version | Fabric | Forge | NeoForge |
 |------------|--------|-------|----------|
