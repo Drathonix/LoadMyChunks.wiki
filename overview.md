@@ -13,7 +13,7 @@ Computercraft support is not fully implemented for all versions past 1.16.5.
 
 ❌= CC:T not available for this version.
 
-NA = Mod loader doesn't exist or LMC just doesn't support this version.
+NA = Mod loader doesn't exist or LMC just doesn't support this version and this mod loader.
 
 | MC_Version | Fabric | Forge | NeoForge |
 |------------|--------|-------|----------|
