@@ -1,3 +1,4 @@
 # Computer Craft
-* [Peripherals](https://github.com/Drathonix/LoadMyChunks/wiki/peripherals)
+## [Overview](https://github.com/Drathonix/LoadMyChunks/wiki/peripherals)
+### [Peripherals](https://github.com/Drathonix/LoadMyChunks/wiki/peripherals)
 
