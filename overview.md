@@ -6,6 +6,7 @@ Load my Chunks provides some integration with Computercraft Including:
 ### Supported Versions
 
 Computercraft support is not fully implemented for all versions past 1.16.5.
+
 ✅= Full Support
 
 ⛔= LMC does not support CC:T
@@ -18,7 +19,7 @@ NA = Mod loader doesn't exist or LMC just doesn't support this version.
 |------------|--------|-------|----------|
 | 1.21       | ✅      | NA    | ✅        |
 | 1.20.6     | ✅      | NA    | ✅        |
-| 1.20.4     |⛔      | ❌     | ⛔|
+| 1.20.4     |⛔      | ⛔      | ⛔|
 | 1.20.1     | ⛔| ⛔| NA       |
 | 1.19.4     | ⛔| ⛔| NA       |
 | 1.19.2     | ⛔| ⛔     | NA       |
