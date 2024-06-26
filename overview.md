@@ -13,7 +13,7 @@ Computercraft support is not fully implemented for all versions past 1.16.5.
 | MC_Version | Fabric | Forge | NeoForge |
 |------------|--------|-------|----------|
 | 1.21       | ✅      | NA    | ✅        |
-| 1.20.6     | ⛔| NA    | ✅        |
+| 1.20.6     | ✅      | NA    | ✅        |
 | 1.20.4     |⛔      | ❌     | ⛔|
 | 1.20.1     | ⛔| ⛔| NA       |
 | 1.19.4     | ⛔| ⛔| NA       |
