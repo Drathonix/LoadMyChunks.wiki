@@ -21,7 +21,7 @@ NA = Mod loader doesn't exist or LMC just doesn't support this version and this 
 | 1.20.6     | ✅      | NA    | ✅        |
 | 1.20.4     |✅      | ❌      | ✅        |
 | 1.20.1     | ✅| ✅        | NA       |
-| 1.19.4     | ⛔|✅ | NA       |
+| 1.19.4     |✅|✅ | NA       |
 | 1.19.2     | ⛔| ⛔     | NA       |
 | 1.18.2     | ⛔|⛔     | NA       |
 | 1.16.5     | ⛔| ⛔| NA       |
