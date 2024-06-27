@@ -17,7 +17,7 @@ Present in all Lagometer blocks, extended by the lmc_chunk_loader peripheral
 
 ### lmc_chunk_loader
 
-Present in all Chunkloader blocks and in turtle chunk loaders.
+Present in all Chunkloader blocks and in turtle chunk loaders. Extends lmc_lagometer.
 
 | Function                      | Description                                                                                                             |
 |-------------------------------|-------------------------------------------------------------------------------------------------------------------------|
