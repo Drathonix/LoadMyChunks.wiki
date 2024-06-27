@@ -25,3 +25,7 @@ NA = Mod loader doesn't exist or LMC just doesn't support this version and this 
 | 1.19.2     | ⛔| ⛔     | NA       |
 | 1.18.2     | ⛔|⛔     | NA       |
 | 1.16.5     | ⛔| ⛔| NA       |
+
+### Other Notes:
+
+In versions older than 1.19.4, a turtle.move failure with cause: "Movement failed" can be caused by the destination being unloaded.
