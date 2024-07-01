@@ -1,4 +1,4 @@
-# Load My Chunks
+# [Load My Chunks](https://github.com/Drathonix/LoadMyChunks/wiki)
 ### [Chunk Loaders](https://github.com/Drathonix/LoadMyChunks/wiki/Chunk-Loaders)
 ### [Lagometer](https://github.com/Drathonix/LoadMyChunks/wiki/Lagometer)
 
