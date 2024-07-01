@@ -4,6 +4,8 @@ Load My Chunks has 17 different chunk loaders, although currently they all work 
 
 Chunk Loaders only load one chunk, use F3+G to see chunk borders.
 
+All Chunk Loaders have a [computercraft peripheral](https://github.com/Drathonix/LoadMyChunks/wiki/peripherals#lmc_chunk_loader).
+
 # How Do Chunk Loaders Work?
 
 Chunk Loaders force load chunks at all times barring specific conditions. Most importantly, they work without needing the player to be online. Forceloaded chunks are Entity and BlockEntity ticking, do be aware that without a player in the chunk hostile mobs will likely despawn very quickly. Whenever a chunk is loaded for the first time, it enters a temporary grace period where it is immune from being unforceloaded.
