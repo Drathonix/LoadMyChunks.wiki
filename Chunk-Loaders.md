@@ -8,7 +8,7 @@ All Chunk Loaders have a [computercraft peripheral](https://github.com/Drathonix
 
 # How Do Chunk Loaders Work?
 
-Chunk Loaders force load chunks at all times barring specific conditions. Most importantly, they work without needing the player to be online. Forceloaded chunks are Entity and BlockEntity ticking, do be aware that without a player in the chunk hostile mobs will likely despawn very quickly. Whenever a chunk is loaded for the first time, it enters a temporary grace period where it is immune from being unforceloaded.
+Chunk Loaders force load chunks at all times barring specific conditions. Most importantly, they work without needing the player to be online. Forceloaded chunks are BlockEntity ticking and can be upgraded to be Entity and Random ticking, do be aware that without a player in the chunk hostile mobs will likely despawn very quickly. Whenever a chunk is loaded for the first time, it enters a temporary grace period where it is immune from being unforceloaded.
 
 ### Overticking
 
