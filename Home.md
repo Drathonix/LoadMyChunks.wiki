@@ -6,6 +6,6 @@
 5. Profit.
 
 # How to Configure Load My Chunks.
-Load My Chunks stores its config in config/loadmychunks.json
+Load My Chunks stores its config in config/loadmychunks.json5
 
 All the fields are commented so there's no need to explain here.
